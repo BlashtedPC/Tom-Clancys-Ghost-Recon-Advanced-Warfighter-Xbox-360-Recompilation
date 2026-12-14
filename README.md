@@ -1,7 +1,7 @@
 <h1 align="center">Tom Clancy's Ghost Recon Advanced Warfighter (2006) Xbox 360 Recompilation (Beta)</h1>
 
 <p align="center">
-<img src="https://github.com/BlashtedPC/Call-of-Duty-3-2006-Xbox-360-Recompilation/blob/main/Call%20of%20Duty%203%20Title%20Image.jpg" alt="Tom Clancy's Ghost Recon Advanced Warfighter Title Image" width="200">
+<img src="https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-2006-Xbox-360-Recompilation/blob/main/Tom%20Clancy's%20Ghost%20Recon%20Advanced%20Warfighter%20Title%20Image.jpg" alt="Tom Clancy's Ghost Recon Advanced Warfighter Title Image" width="200">
 </p>
 
 <h1 align="center">Twenty years later, Tom Clancy's Ghost Recon Advanced Warfighter is back.</h1>
