@@ -55,7 +55,7 @@ This DLC pack is optional and is not included with the recompilation. If you hav
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <p align="center">
-<strong>Recommended Installation:</strong> Install via RecompLauncher's Catalog via Easy Setup. Just search for Tom Clancy's Ghost Recon Advanced Warfighter (Xbox 360) in the Catalog, click Install, then click Easy Setup, then select the game file and the update file from your local folder. Done! 
+<strong>Recommended Installation:</strong> Install via RecompLauncher's Catalog via Easy Setup. Just search for Tom Clancy's Ghost Recon Advanced Warfighter (Xbox 360) in the Catalog, click Install, then click Easy Setup, then select the game file and the update file from your local folder. The build process will automatically download and install any missing tools on your local machine via PowerShell (CMake, Ninja, LLVM/Clang, Windows C++ Tools, SDK) so you do not have to! Once that is done, any of my recompilation projects in the future will install even quicker on your machine! Done! 
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/Tom-Clancy-s-Ghost-Recon-Advanced-Warfighter-2006-Xbox-360-Recompilation"><strong>View Tom Clancy's Ghost Recon Advanced Warfighter on RecompLauncher</strong></a></p>
