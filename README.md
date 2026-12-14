@@ -40,7 +40,7 @@ The original Xbox 360 release of Tom Clancy’s Ghost Recon Advanced Warfighter 
 
 - Chapter 2: Four new co-op missions set in Nicaragua, eight multiplayer map variants, and two new multiplayer game types.
 
-This DLC pack is optional and are not included with the recompilation. If you have a lawfully acquired copy of the DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for Tom Clancy's Ghost Recon Advanced Warfighter. No DLC is required to play the base game.
+This DLC pack is optional and is not included with the recompilation. If you have a lawfully acquired copy of the DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for Tom Clancy's Ghost Recon Advanced Warfighter. No DLC is required to play the base game.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
