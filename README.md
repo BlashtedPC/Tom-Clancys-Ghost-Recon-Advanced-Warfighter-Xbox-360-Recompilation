@@ -7,7 +7,7 @@
 <h1 align="center">Twenty years later, GRAW is back.</h1>
 
 <p align="center">
-  Originally developed by Ubisoft Paris and Red Storm Entertainment, the Xbox 360 tactical shooter Tom Clancy’s Ghost Recon Advanced Warfighter (2006) returns as a native PC experience.
+  Originally developed by Ubisoft Paris and Red Storm Entertainment, the Xbox 360 version of tactical shooter Tom Clancy’s Ghost Recon Advanced Warfighter (2006) returns as a native PC experience.
 </p>
 
 <h2 align="center">RexLiveless, Multiplayer, Leaderboards, and Achievements</h2>
