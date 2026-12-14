@@ -1,0 +1,2 @@
+# Tom-Clancy-s-Ghost-Recon-Advanced-Warfighter-2006-Xbox-360-Recompilation
+Originally developed by Ubisoft Paris and Red Storm Entertainment, the Xbox 360 tactical shooter Tom Clancy’s Ghost Recon Advanced Warfighter (2006) returns as a native PC experience. Lead the Ghosts as Captain Scott Mitchell through a coup in Mexico City and witness the return of the original’s co-op missions and competitive multiplayer.
