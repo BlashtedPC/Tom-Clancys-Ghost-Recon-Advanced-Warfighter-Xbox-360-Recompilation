@@ -48,7 +48,7 @@ This DLC pack is optional and is not included with the recompilation. If you hav
                                           
 <p align="center">~ Windows 10 (64-bit) or later</p>
   
-<p align="center">~ Your own legally acquired Xbox 360 copy of Tom Clancy's Ghost Recon Advanced Warfighter along with the game's Title Update #3 file</p> 
+<p align="center">~ Your own legally acquired Xbox 360 copy of Tom Clancy's Ghost Recon Advanced Warfighter along with the game's Title Update #2 file</p> 
 
 <p align="center">~ RecompLauncher (Preferred Method) or ZIP download from Releases Section (Manual)</p>
 
