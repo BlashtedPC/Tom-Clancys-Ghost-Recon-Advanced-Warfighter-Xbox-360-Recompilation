@@ -13,7 +13,7 @@
 <h2 align="center">RexLiveless, Multiplayer, Leaderboards, and Achievements</h2>
 
 - The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. 
-- Fight through the Normandy breakout in the single-player campaign, play with up to 4 players in split-screen, or take the fight online with up to 24 players. Host custom matches or join ranked and casual lobbies across six modes: Battle, Team Battle, War, Headquarters, Capture the Flag, and Single Flag Capture the Flag.
+- Lead the Ghosts through Mexico City in the single-player campaign, team up in a separate co-op campaign, or compete with up to 4 players in local split-screen and 16 online. Host custom matches or join ranked and casual lobbies, with modes like Siege, Domination, Hamburger Hill, and Capture the Flag.
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration. 
 - Unlock the original Tom Clancy's Ghost Recon Advanced Warfighter achievements through RexLiveless and RecompLauncher. 
 
@@ -21,7 +21,7 @@
 
 - Play with a compatible controller or use the keyboard and mouse to participate in warfare. Remap keyboard and mouse controls inspired by modern shooters in RecompLauncher.
 - Prompts switch automatically between your current keybinds and **Xbox, PlayStation, or Nintendo Switch** button icons.
-- Bring your original Call of Duty 3 Xbox 360 DLC, including the Valor Map Pack, the Bravo Map Pack, and the free Champs bonus map, to play all 11 additional multiplayer maps natively on PC.
+- Bring your original Xbox 360 Chapter 2 DLC to continue GRAW’s co-op campaign with four new missions in Nicaragua and revisit eight multiplayer maps at different times of day, all natively on PC.
 - Fine-tune the picture with full screen and windowed modes, FXAA, anisotropic filtering, VSync, variable refresh rate, resolutions up to 8K, and proper 60 FPS support.
 - Enable HDR in RecompLauncher, with adjustable HDR brightness and automatic SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well. 
@@ -36,13 +36,11 @@
 
 <h2 align="center">Original Xbox 360 DLC</h2>
 
-The original Xbox 360 release of Call of Duty 3 received two downloadable map packs and one free bonus map:
+The original Xbox 360 release of Tom Clancy’s Ghost Recon Advanced Warfighter received one gameplay expansion:
 
-- Valor Map Pack
-- Bravo Map Pack 
-- Champs Bonus Map
+- Chapter 2: Four new co-op missions set in Nicaragua, eight multiplayer map variants, and two new multiplayer game types.
 
-These DLC packs are optional and are not included with the recompilation. If you have a lawfully acquired copy of a DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for Call of Duty 3. No DLC is required to play the base game.
+This DLC pack is optional and are not included with the recompilation. If you have a lawfully acquired copy of the DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for Tom Clancy's Ghost Recon Advanced Warfighter. No DLC is required to play the base game.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
