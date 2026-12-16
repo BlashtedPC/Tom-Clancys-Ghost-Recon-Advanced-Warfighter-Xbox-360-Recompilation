@@ -61,7 +61,7 @@ This DLC pack is optional and is not included with the recompilation. If you hav
 
 <p align="center"><strong>What you need to install</strong></p>
 
-<p align="center">Your own legally acquired Xbox 360 copy of Tom Clancy's Ghost Recon Advanced Warfighter and the required title update file.</p>
+<p align="center">Your own legally acquired Xbox 360 copy of Tom Clancy's Ghost Recon Advanced Warfighter and the Title Update #2 file.</p>
 
 <p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.</p>
 
