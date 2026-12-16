@@ -90,15 +90,15 @@ If you want to play without RecompLauncher, download the latest Windows ZIP from
 <h3 align="center">Where to find error logs for troubleshooting</h3>
 
 <p align="center">
-  <strong>RecompLauncher:</strong> Open the game’s settings in RecompLauncher and click <strong>Open Logs Folder</strong>. Attach the game log. If <strong>Easy Setup</strong> failed before the game launched, click <strong>Open Full Log</strong> on the error screen instead.
+  <strong>RecompLauncher:</strong> Open GRAW’s settings in RecompLauncher and click <strong>Open Logs Folder</strong>. Attach <code>graw.log</code>. If <strong>Easy Setup</strong> failed before the game launched, click <strong>Open Full Log</strong> on the error screen instead.
 </p>
 
 <p align="center">
-  <strong>Standalone on Windows:</strong> Attach the newest game log from the standalone installation’s logs folder. If the game installed a standalone update, check the newest installed version’s logs folder. For an update failure, attach the update log if available.
+  <strong>Standalone on Windows:</strong> Paste <code>%LOCALAPPDATA%\GRAW-Recomp-version\bin\logs</code> into File Explorer, replacing <code>version</code> with the version you originally installed, for example, <code>1.3.2</code>. Attach the newest <code>graw*.log</code>. If GRAW installed a standalone update, look in <code>.standalone-updates</code> under that same install folder, then open the newest installed version’s <code>prepared\bin\logs</code> folder. For update failures, attach <code>update.log</code> from <code>.standalone-updates</code>.
 </p>
 
 <p align="center">
-If you encounter any issues or bugs, please raise an issue on the Issues tab with appropriate information, the game version, and log data. Please redact any personal information if desired. Please ensure you check the Issues list for known issues before leaving feedback or filing a new issue.
+If you encounter any issues or bugs, please raise an issue on the Issues tab with appropriate information, GRAW version, and log data. Please redact any personal information if desired. Please ensure you check the Issues list for known issues before leaving feedback or filing a new issue.
 </p>
 
 <p align="center"><a href="https://github.com/BlashtedPC/Tom-Clancy-s-Ghost-Recon-Advanced-Warfighter-2006-Xbox-360-Recompilation/issues"><strong>Raise Issue Here</strong></a></p>
