@@ -14,7 +14,7 @@
 
 <h2 align="center">RexLiveless, Multiplayer, Leaderboards, and Achievements</h2>
 
-- The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes.
+- The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from the game’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
 - Lead the Ghosts through Mexico City in the single-player campaign, team up in a separate co-op campaign, or compete with up to 4 players in local split-screen and 16 online. Host custom matches or join ranked and casual lobbies, with modes like Siege, Domination, Hamburger Hill, and Capture the Flag.
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Unlock the original Tom Clancy's Ghost Recon Advanced Warfighter achievements through RexLiveless and RecompLauncher.
