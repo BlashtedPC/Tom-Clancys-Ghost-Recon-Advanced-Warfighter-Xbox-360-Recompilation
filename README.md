@@ -24,26 +24,31 @@
 
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
 - Click an achievement toast or press your controller’s **Guide** button while it’s visible to open the exact achievement in the Guide.
-- Update to the current compatible build before joining online matches. An online update requirement does not block offline play. The Windows beta is PC-only; cross-platform play and cross-saves are for compatible future ports, not Xbox 360 consoles.
+- Update to the current compatible build before joining online matches. An online update requirement does not block offline play.
+- **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. This beta is Windows-only and does not connect to Xbox 360 consoles.
 - **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. **Discord Rich Presence** and **Join Game** are opt-in. In private, unranked lobbies, let Twitch or YouTube viewers vote on the next map or rules; the host makes the final call.
-- Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Complete co-op missions, finish multiplayer matches, or work toward a season-long objective. Challenges and consecutive-day play streaks can unlock cosmetics, such as profile badges and nameplates. Rewards never equip automatically.
+- Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Complete co-op missions, finish multiplayer matches, or work toward a season-long objective. Weekend rewards include Ghost insignia and callsign badges. Seasonal challenges have larger goals and can unlock an embroidered Ghost patch and matching nameplate.
+- Progress from level 1 to 100 and show your level next to your name in multiplayer lobbies.
+- Reach level 100 to advance to the next Prestige and start again at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks its own emblem and nameplate. Reach level 100 at Prestige 10 to earn **Master Prestige**, with the **Ghost Command** diamond nameplate and an exclusive emblem.
+- Play on 7 consecutive days to earn the **Ghost Recon Patch** badge or 30 consecutive days to earn the **Ghost Veteran** nameplate. Look for holiday and seasonal cosmetics throughout the year, such as a frost-edged Ghost emblem in winter or a marigold nameplate in autumn. Play during the Founder’s window announced in the release notes to earn the **First Deployment Founder’s badge and nameplate**. Rewards are cosmetic and never equip automatically.
 
 <h2 align="center">DLC, Cosmetics, Custom Music, and Mod Support</h2>
 
 - Bring your original Xbox 360 Chapter 2 DLC to continue GRAW’s co-op campaign with four new missions in Nicaragua and revisit eight multiplayer maps at different times of day, all natively on PC. See **Official Xbox 360 DLC** below for installation.
-- Browse compatible add-ons from **RexLiveless Guide → Games & Apps → Download Content**. Use **Open DLC Folder** in game settings to find the content location; use the build’s instructions for any supported mods. The original DLC does not require mods.
-- Preview and equip unlocked cosmetics and an optional country flag in the Guide’s **Cosmetics** menu. Turn off **Show Cosmetics** in **Game Settings** to restore the original presentation without losing your unlocks.
+- Drop compatible DLC and mods into `DLC/Mods` and find them under **RexLiveless Guide → Games & Apps → Download Content**. In RecompLauncher or standalone **Game Settings**, click **Open DLC/Mods Folder** to open the correct location for your install.
+- Preview and equip unlocked badges, emblems, nameplates, and an optional country flag in the Guide’s **Cosmetics** menu. Other players can see equipped profile cosmetics in compatible online lobbies. Turn off **Show Cosmetics** in RecompLauncher or standalone **Game Settings** to restore the original look without losing your unlocks.
 - Bring your own soundtrack to menus and gameplay. Drop WAV tracks into <code>Music</code>, or create one folder per playlist under <code>Music/Playlists</code>. Open **RexLiveless Guide → Settings → Custom Music** to pick a track, play a playlist, or shuffle. Choose **Off** to restore the original music. Custom music is separate from sound effects and dialogue.
 
 <h2 align="center">Controls, Accessibility, VR, and Graphics</h2>
 
 - Play with a compatible controller or use the keyboard and mouse to participate in warfare. Remap keyboard and mouse controls inspired by modern shooters in the game settings.
-- Prompts switch automatically between your current keybinds and **Xbox, PlayStation, or Nintendo Switch** button icons.
-- Navigate menus with mouse, keyboard, or a compatible controller. Use the game settings to adjust keyboard and mouse bindings, including aim and crouch options where provided.
+- Use the mouse to navigate every menu, click options, and confirm prompts. Button prompts switch automatically between your current keybinds and the active supported controller’s glyphs in the original menus and the **RexLiveless Guide**, including **Xbox, PlayStation, and Nintendo Switch**. Adjust aim and crouch bindings in **Game Settings** where provided.
 - **Adaptive controllers:** Use the **Xbox Adaptive Controller** or **PlayStation Access controller** with custom mappings. Adjust the left-stick deadzone and other controller options under **Controls**.
-- **More controllers:** Use wired GameCube or WaveBird controllers through a compatible USB adapter, or use a Wii Remote and Nunchuk for menu navigation. A compatible IR sensor bar enables pointer input with saved calibration. Use Steam Controller trackpads for mouse input. Button prompts follow the active supported device.
-- **Enhanced controller feedback:** Enable supported DualSense adaptive triggers and Xbox impulse trigger feedback under **Controls**.
-- **VR virtual screen:** Play on a virtual screen on Windows through a compatible headset and runtime, such as Meta Quest or SteamVR. Use supported controllers to point at menus. Hand pinch or opt-in gaze selection depends on headset and runtime capabilities.
+- **Wii Remote and Nunchuk:** With a compatible IR sensor bar, point at menus with a tilting glove cursor and save your calibration between sessions. Navigate with the D-pad or Nunchuk thumbstick, press **A** to select, and press **Home** to open the **RexLiveless Guide**.
+- **GameCube and WaveBird:** Use a wired GameCube controller or wireless WaveBird through a compatible USB adapter, with GameCube button prompts in menus and the Guide.
+- **Steam Controller:** Use the trackpads as mouse input and see matching Steam Controller glyphs.
+- **Enhanced controller feedback** is on by default under **Controls**. It enables DualSense adaptive triggers, Xbox impulse trigger rumble, and advanced haptics on supported DualSense, Nintendo Switch 2, and Steam Controller hardware. Controller features depend on the device and connection.
+- **VR virtual screen:** Play on an optional virtual screen on Windows, with Linux/Steam Deck and compatible Android headsets covered as those ports become available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching glyphs. Menu hand-pinch and opt-in gaze selection depend on the headset and runtime.
 - Fine-tune the picture with full-screen and windowed modes, DirectX 12 or Vulkan rendering, FXAA, anisotropic filtering, VSync, variable refresh rate, resolutions up to 8K, and proper 60 FPS support.
 - Enable **HDR output** in **Graphics** on a compatible display. Adjust paper white and black levels for your screen, with SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well.
@@ -52,7 +57,7 @@
 
 - See the message of the day on the main menu to stay up to date with the latest.
 - Check the **Active Matches** count above the message of the day. It includes waiting lobbies and matches in progress, both casual and ranked.
-- Check the local clock and FPS counter in the top-right corner. The clock follows the Windows 12- or 24-hour format. Adjust the counter in **RexLiveless Guide → Settings → Game Settings → Show FPS Counter**.
+- Check the local clock and FPS counter in the top-right corner. The clock follows the Windows 12- or 24-hour format. The FPS counter is on by default. Turn it off under **RexLiveless Guide → Settings → Game Settings → Show FPS Counter**.
 - Catch **GRAW Daily** in the scrolling ticker for facts about the game and its series. See project credits and track seasonal and weekend challenge progress from the main menu.
 - Back up supported saves and settings with RecompLauncher Cloud Saves. This is a backup for supported data, not a promise of cross-platform saves.
 - Install through RecompLauncher Easy Setup for the easiest flow while Copy Verification checks that your game file is compatible, or install via the standalone option.
@@ -65,8 +70,8 @@ The original Xbox 360 release of Tom Clancy’s Ghost Recon Advanced Warfighter 
 
 **Chapter 2 is DLC, not a title update.** This DLC pack is optional and is not included with the recompilation. If you have a lawfully acquired copy of the DLC pack, add it to the DLC folder for it to appear in-game. No DLC is required to play the base game.
 
-- **RecompLauncher:** Open the game’s settings and click **Open DLC Folder**.
-- **Standalone on Windows:** Open **GRAW Settings.cmd** from your install folder and use **Open DLC Folder**.
+- **RecompLauncher:** Open the game’s settings and click **Open DLC/Mods Folder**.
+- **Standalone on Windows:** Open **GRAW Settings.cmd** from your install folder and use **Open DLC/Mods Folder**.
 
 ---
 
