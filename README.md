@@ -46,7 +46,7 @@
 - **GameCube and WaveBird:** Use a wired GameCube controller or wireless WaveBird through a compatible USB adapter, with GameCube button prompts in menus and the Guide.
 - **Steam Controller:** Use the trackpads as mouse input and see matching Steam Controller glyphs.
 - **Enhanced controller feedback** is on by default under **Controls**. It enables DualSense adaptive triggers, Xbox impulse trigger rumble, and advanced haptics on supported DualSense, Nintendo Switch 2, and Steam Controller hardware. Controller features depend on the device and connection.
-- **VR virtual screen:** Play on an optional virtual screen on Windows, with Linux/Steam Deck and compatible Android headsets covered as those ports become available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching glyphs. Menu hand-pinch and opt-in gaze selection depend on the headset and runtime.
+- **VR virtual screen:** Play on an optional virtual screen on Windows, with Linux/Steam Deck covered as that port becomes available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching glyphs. Menu hand-pinch and opt-in gaze selection depend on the headset and runtime.
 - Fine-tune the picture with full-screen and windowed modes, DirectX 12 or Vulkan rendering, FXAA, anisotropic filtering, VSync, variable refresh rate, resolutions up to 8K, and proper 60 FPS support.
 - Enable **HDR output** in **Graphics** on a compatible display. Adjust paper white and black levels for your screen, with SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well.
