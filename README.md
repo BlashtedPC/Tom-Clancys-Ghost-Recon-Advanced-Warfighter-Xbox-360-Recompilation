@@ -28,7 +28,7 @@
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Complete co-op missions, finish multiplayer matches, or work toward a season-long objective. Weekend rewards include Ghost insignia and callsign badges. Seasonal challenges have larger goals and can unlock an embroidered Ghost patch and matching nameplate.
 - Progress from level 1 to 100 and show your level next to your name in multiplayer lobbies.
 - Reach level 100 to advance to the next Prestige and start again at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks its own emblem and nameplate. Reach level 100 at Prestige 10 to earn **Master Prestige**, with the **Ghost Command** diamond nameplate and an exclusive emblem.
-- Play on 7 consecutive days to earn the **Ghost Recon Patch** badge or 30 consecutive days to earn the **Ghost Veteran** nameplate. Look for holiday and seasonal cosmetics throughout the year, such as a frost-edged Ghost emblem in winter or a marigold nameplate in autumn. Play before **February 1, 2027** to earn the **First Deployment Founder’s badge and nameplate**. Rewards are cosmetic and never equip automatically.
+- Play on 7 consecutive days to earn the **Ghost Recon Patch** badge or 30 consecutive days to earn the **Ghost Veteran** nameplate. Look for holiday and seasonal cosmetics throughout the year, such as a frost-edged Ghost emblem in winter or a marigold nameplate in autumn. Play before **March 1, 2027** to earn the **First Deployment Founder’s badge and nameplate**. Rewards are cosmetic and never equip automatically.
 
 <h2 align="center">DLC, Cosmetics, Custom Music, and Mod Support</h2>
 
