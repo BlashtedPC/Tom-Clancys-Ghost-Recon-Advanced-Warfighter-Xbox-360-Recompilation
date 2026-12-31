@@ -628,6 +628,47 @@
       }
     },
     {
+      "id": "frame_rate",
+      "label": "Refresh Rate",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "60 Hz",
+          "set": {
+            "graw/frame_rate": "\"60\""
+          }
+        },
+        {
+          "label": "120 Hz",
+          "set": {
+            "graw/frame_rate": "\"120\""
+          }
+        },
+        {
+          "label": "144 Hz",
+          "set": {
+            "graw/frame_rate": "\"144\""
+          }
+        },
+        {
+          "label": "165 Hz",
+          "set": {
+            "graw/frame_rate": "\"165\""
+          }
+        },
+        {
+          "label": "240 Hz",
+          "set": {
+            "graw/frame_rate": "\"240\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw/frame_rate": "\"60\""
+      }
+    },
+    {
       "id": "anisotropic",
       "label": "Anisotropic Filtering",
       "group": "Display",
