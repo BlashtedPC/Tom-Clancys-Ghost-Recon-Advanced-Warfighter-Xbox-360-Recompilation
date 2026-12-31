@@ -1,4 +1,4 @@
-<h1 align="center">Tom Clancy's Ghost Recon Advanced Warfighter (2006) Xbox 360 Recompilation (Beta)</h1>
+<h1 align="center">Tom Clancy's Ghost Recon Advanced Warfighter (2006) Xbox 360 Recompilation</h1>
 
 <p align="center">
 <img src="https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation/blob/main/Tom%20Clancy%27s%20Ghost%20Recon%20Advanced%20Warfighter%20Title%20Image.jpg?raw=true" alt="Tom Clancy's Ghost Recon Advanced Warfighter Title Image" width="200">
@@ -11,7 +11,7 @@
   Lead the Ghosts as Captain Scott Mitchell through Mexico City, or team up for the separate co-op campaign.
 </p>
 
-<p align="center"><strong>WINDOWS BETA PREVIEW: This README describes the intended Windows beta feature set. The project is still in development, and details and availability may change between builds. Expect bugs, crashes, and performance issues.</strong></p>
+<p align="center"><strong>IN DEVELOPMENT: No release has been published yet. This README describes the features planned for version 1.0 on Windows; not all of them work yet, and details may change before release.</strong></p>
 
 ---
 
@@ -22,7 +22,7 @@
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Unlock the original Tom Clancy's Ghost Recon Advanced Warfighter achievements through RexLiveless and RecompLauncher.
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
-- **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. This beta is Windows-only and does not connect to Xbox 360 consoles.
+- **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. Version 1.0 is Windows-only and does not connect to Xbox 360 consoles.
 - **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. 
 - **Discord Rich Presence** lets you show when you’re in the menus, leading your squad through the campaign, or playing co-op or competitive multiplayer.
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Complete co-op missions, finish multiplayer matches, or work toward a season-long objective. Weekend rewards include Ghost insignia and callsign badges. Seasonal challenges have larger goals and can unlock an embroidered Ghost patch and matching nameplate.
@@ -81,15 +81,15 @@ The original Xbox 360 release of Tom Clancy’s Ghost Recon Advanced Warfighter 
 
 <p align="center"><strong>Recommended free space for setup</strong></p>
 
-<p align="center"><strong>Windows:</strong> The clean Windows build’s disk-space requirement hasn’t been measured yet. Allow separate space for your original game files and any optional DLC.</p>
+<p align="center"><strong>Windows:</strong> A test install used about 6 GB. Allow separate space for your original game files and any optional DLC.</p>
 
 <p align="center"><strong>What you need to install</strong></p>
 
-<p align="center">Your own lawfully acquired Xbox 360 copy of GRAW, with an already-readable <code>default.xex</code>, the corresponding game files, and the matching <strong>Title Update #2 (TU2)</strong> for your Xbox 360 copy. Xbox 360 Title ID: <code>555307D5</code>. Chapter 2 is optional and does not replace the title update.</p>
+<p align="center">Your own lawfully acquired Xbox 360 copy of GRAW (World, USA/Europe) and the matching <strong>Title Update #2 (TU2)</strong> for your Xbox 360 copy. Xbox 360 Title ID: <code>555307D5</code>. Chapter 2 is optional and does not replace the title update.</p>
 
-<p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from <a href="https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation/releases">Releases</a> when the beta is published.</p>
+<p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from <a href="https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation/releases">Releases</a> once version 1.0 is published.</p>
 
-<p align="center">ISO and SVOD are intended as game-data sources. Check the build notes for supported formats and provide the already-readable executable requested by setup; the game image is not a substitute for that input.</p>
+<p align="center">Setup accepts a disc image (ISO), a Games on Demand (SVOD) header file with its data folder, or a folder of extracted game files. Visual Studio C++ Build Tools and LLVM must be installed.</p>
 
 <p align="center"><em>Support for macOS, iOS, and Roku is not planned. I'm focusing on platforms that give players more freedom to build, install, and run GRAW on their own terms, not platforms that restrict your technical freedoms.</em></p>
 
@@ -98,7 +98,7 @@ The original Xbox 360 release of Tom Clancy’s Ghost Recon Advanced Warfighter 
 <h1 align="center">Recommended Installation via RecompLauncher</h1>
 
 <p align="center">
-When the beta is available in the catalog, search for <strong>Tom Clancy's Ghost Recon Advanced Warfighter (Xbox 360)</strong> in RecompLauncher. Select <strong>Install → Easy Setup</strong>, then provide your own already-readable <code>default.xex</code> and the corresponding Xbox 360 game files. When setup asks for the update, select your matching <strong>Title Update #2 (TU2)</strong>, not the Chapter 2 DLC package. Copy Verification checks that the game input matches the setup requirements. Setup reuses compatible tools already installed and prompts if it needs to install missing tools. The first build may take several minutes.
+Once version 1.0 is in the catalog, search for <strong>Tom Clancy's Ghost Recon Advanced Warfighter (Xbox 360)</strong> in RecompLauncher. Select <strong>Install → Easy Setup</strong>, then provide your own Xbox 360 game. When setup asks for the update, select your matching <strong>Title Update #2 (TU2)</strong>, not the Chapter 2 DLC package. Copy Verification checks that the game input matches the setup requirements. Setup reuses compatible tools already installed and prompts if it needs to install missing tools. The first build may take a while; in testing it took about 20 minutes.
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/Tom-Clancy-s-Ghost-Recon-Advanced-Warfighter-2006-Xbox-360-Recompilation"><strong>View Tom Clancy's Ghost Recon Advanced Warfighter on RecompLauncher</strong></a></p>
@@ -108,7 +108,7 @@ When the beta is available in the catalog, search for <strong>Tom Clancy's Ghost
 <p align="center"><strong>Standalone Installation for Windows:</strong></p>
 
 <p align="center">
-If you want to play without RecompLauncher, download the latest Windows ZIP from Releases and extract it. Open the extracted folder, double-click <code>Start GRAW.cmd</code>, and provide your own already-readable <code>default.xex</code> and the corresponding Xbox 360 game files. Select your matching <strong>Title Update #2 (TU2)</strong> when setup asks for the title update. <strong>Do not select Chapter 2 as the title update:</strong> it is optional DLC and goes in <code>DLC/Mods</code>. If any required build tools are missing, setup will ask whether to install them. Once the game finishes building, click <strong>OK</strong> to play. For future sessions, use the <strong>Ghost Recon Advanced Warfighter (2006)</strong> desktop shortcut that setup creates, or double-click <code>Start GRAW.cmd</code> again. Both launch the game and handle standalone updates. Keep the extracted folder in place so the shortcut can find it. To edit the game settings for a standalone install, run <code>GRAW Settings.cmd</code> from your install folder or click the desktop shortcut the install created for you. You should have two desktop shortcuts ready to go: one for the game, one for the settings. If it is listed alongside the release, <code>Windows.Licensing.zip</code> is for dependency notices and is not required to play.
+If you want to play without RecompLauncher, download the latest Windows ZIP from Releases and extract it. Open the extracted folder, double-click <code>Start GRAW.cmd</code>, and provide your own Xbox 360 game. Select your matching <strong>Title Update #2 (TU2)</strong> when setup asks for the title update. <strong>Do not select Chapter 2 as the title update:</strong> it is optional DLC and goes in <code>DLC/Mods</code>. If any required build tools are missing, setup will ask whether to install them. Once the game finishes building, click <strong>OK</strong> to play. For future sessions, use the <strong>Ghost Recon Advanced Warfighter (2006)</strong> desktop shortcut that setup creates, or double-click <code>Start GRAW.cmd</code> again. Both launch the game and handle standalone updates. Keep the extracted folder in place so the shortcut can find it. To edit the game settings for a standalone install, run <code>GRAW Settings.cmd</code> from your install folder or click the desktop shortcut the install created for you. You should have two desktop shortcuts ready to go: one for the game, one for the settings. If it is listed alongside the release, <code>Licensing.Windows.zip</code> is for dependency notices and is not required to play.
 </p>
 
 ---

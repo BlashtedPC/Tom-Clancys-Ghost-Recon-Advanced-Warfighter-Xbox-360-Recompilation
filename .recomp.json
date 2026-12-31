@@ -22,5 +22,5 @@
       "url": "https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation"
     }
   ],
-  "notes": "Requires an already-readable default.xex supplied by the player from their own Xbox 360 copy. Chapter 2 is add-on content, not a title update. The required title update is still being verified."
+  "notes": "In development. Requires the player's own Xbox 360 copy (ISO, Games on Demand or extracted files) and Title Update 2. Chapter 2 is optional add-on content, not a title update."
 }

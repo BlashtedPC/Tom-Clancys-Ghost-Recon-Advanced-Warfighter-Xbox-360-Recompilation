@@ -2,19 +2,19 @@
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
   "name": "Tom Clancy's Ghost Recon Advanced Warfighter (Xbox 360)",
-  "repo": "BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-2006-Xbox-360-Recompilation",
+  "repo": "BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation",
   "inputs": [
     {
       "id": "game",
       "role": "game",
-      "label": "Your Xbox 360 copy of Tom Clancy's Ghost Recon Advanced Warfighter",
-      "help": "Select an ISO dumped from your original Xbox 360 disc.",
+      "label": "Ghost Recon Advanced Warfighter, World (USA, Europe) Xbox 360 copy",
+      "help": "Your World (USA, Europe) disc image (ISO), the SVOD (Games on Demand) header file with its matching .data folder beside it, or a folder with the extracted files.",
       "formats": [
         {
-          "type": "file",
-          "extensions": [
-            "iso"
-          ]
+          "type": "file"
+        },
+        {
+          "type": "folder"
         }
       ],
       "check": {
@@ -26,8 +26,8 @@
     {
       "id": "update",
       "role": "update",
-      "label": "Title Update 3",
-      "help": "Select your own Xbox 360 Title Update 3 file for this game.",
+      "label": "World Title Update 2",
+      "help": "Select the original raw TU2 file for this World release: TU_1AL61UL_0000004000000.00000000000G1. Do not select Chapter 2 DLC, a ZIP, or an executable patch.",
       "formats": [
         {
           "type": "file"
@@ -42,25 +42,32 @@
   ],
   "start": {
     "program": [
-      "graw.exe"
+      "graw_prepare.exe"
     ],
     "args": [
-      "--game_data_root={data}/game",
-      "--update_data_root={data}/update"
-    ]
+      "--play",
+      "--out={data}/graw-local",
+      "--data={data}/saves"
+    ],
+    "opens": "game"
   },
   "prepare": {
     "program": [
       "graw_prepare.exe"
     ],
     "args": [
+      "--setup",
       "--game={input:game}",
-      "--content={input:update}",
-      "--out={data}"
+      "--update={input:update}",
+      "--out={data}/graw-local",
+      "--no-shortcut"
     ],
-    "label": "Preparing Tom Clancy's Ghost Recon Advanced Warfighter from your disc and title update",
+    "label": "Checking your copy, then building the game on this PC (this may take a couple minutes)",
     "done": [
-      "{data}/install-ready.txt"
+      "{data}/graw-local/install-ready-0.5.0.txt",
+      "{data}/graw-local/front/build/graw.exe",
+      "{data}/graw-local/mp/build/grawmp.exe",
+      "{data}/graw-local/campaign/build/grawyeti.exe"
     ]
   },
   "config": [
@@ -69,7 +76,7 @@
       "format": "toml",
       "file": [
         {
-          "path": "{data}/graw.toml"
+          "path": "{data}/saves/graw.toml"
         }
       ]
     }
@@ -84,18 +91,112 @@
         {
           "label": "Off",
           "set": {
-            "fullscreen": "false"
+            "ui/fullscreen": "false"
           }
         },
         {
           "label": "On",
           "set": {
-            "fullscreen": "true"
+            "ui/fullscreen": "true"
           }
         }
       ],
       "defaults": {
-        "fullscreen": "false"
+        "ui/fullscreen": "false"
+      }
+    },
+    {
+      "id": "render_resolution",
+      "label": "Render Resolution",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Match Desktop",
+          "set": {
+            "graw/render_resolution": "\"auto\""
+          }
+        },
+        {
+          "label": "1280 x 720",
+          "set": {
+            "graw/render_resolution": "\"720p\""
+          }
+        },
+        {
+          "label": "1920 x 1080",
+          "set": {
+            "graw/render_resolution": "\"1080p\""
+          }
+        },
+        {
+          "label": "2560 x 1440",
+          "set": {
+            "graw/render_resolution": "\"1440p\""
+          }
+        },
+        {
+          "label": "3840 x 2160",
+          "set": {
+            "graw/render_resolution": "\"4k\""
+          }
+        },
+        {
+          "label": "5120 x 2880",
+          "set": {
+            "graw/render_resolution": "\"5k\""
+          }
+        },
+        {
+          "label": "7680 x 4320",
+          "set": {
+            "graw/render_resolution": "\"8k\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw/render_resolution": "\"auto\""
+      }
+    },
+    {
+      "id": "anisotropic",
+      "label": "Anisotropic Filtering",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "gpu/anisotropic_override": "0"
+          }
+        },
+        {
+          "label": "2x",
+          "set": {
+            "gpu/anisotropic_override": "2"
+          }
+        },
+        {
+          "label": "4x",
+          "set": {
+            "gpu/anisotropic_override": "3"
+          }
+        },
+        {
+          "label": "8x",
+          "set": {
+            "gpu/anisotropic_override": "4"
+          }
+        },
+        {
+          "label": "16x",
+          "set": {
+            "gpu/anisotropic_override": "5"
+          }
+        }
+      ],
+      "defaults": {
+        "gpu/anisotropic_override": "3"
       }
     },
     {
@@ -107,38 +208,117 @@
         {
           "label": "Off",
           "set": {
-            "vsync": "false"
+            "gpu/vsync": "false"
           }
         },
         {
           "label": "On",
           "set": {
-            "vsync": "true"
+            "gpu/vsync": "true"
           }
         }
       ],
       "defaults": {
-        "vsync": "true"
+        "gpu/vsync": "true"
+      }
+    },
+    {
+      "id": "fxaa",
+      "label": "FXAA",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "gpu.xenos/swap_post_effect": "\"none\""
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "gpu.xenos/swap_post_effect": "\"fxaa\""
+          }
+        }
+      ],
+      "defaults": {
+        "gpu.xenos/swap_post_effect": "\"none\""
+      }
+    },
+    {
+      "id": "clock",
+      "label": "Clock",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "graw.hud/show_clock": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "graw.hud/show_clock": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "graw.hud/show_clock": "true"
+      }
+    },
+    {
+      "id": "fps",
+      "label": "FPS Counter",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "graw.hud/show_fps": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "graw.hud/show_fps": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "graw.hud/show_fps": "true"
       }
     }
   ],
   "saves": [
-    "{data}/saves"
+    "{data}/saves/user"
   ],
   "folders": {
     "saves": [
       {
-        "path": "{data}/saves"
+        "path": "{data}/saves/user"
       }
     ],
     "game": [
       {
-        "path": "{data}/game"
+        "path": "{data}/graw-local/game"
       }
     ],
     "update": [
       {
-        "path": "{data}/update"
+        "path": "{data}/graw-local/update"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/saves/logs"
+      }
+    ],
+    "cache": [
+      {
+        "path": "{data}/saves/cache"
       }
     ]
   },

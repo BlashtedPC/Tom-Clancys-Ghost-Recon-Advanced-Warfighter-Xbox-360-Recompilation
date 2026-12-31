@@ -1,0 +1,270 @@
+{
+  "size": 15226,
+  "modified": 1798683784,
+  "sha256": "787ad66ea1a1d82b92b01d6a08dcb85df78a29bf84fc6ad36ddb7bf713bcac59",
+  "table": {
+    "title_id": "555307D5",
+    "achievements": [
+      {
+        "id": 6,
+        "title": "Heavyweight (Multiplayer)",
+        "description": "Get a total of 10,000 kills in multiplayer",
+        "gamerscore": 24
+      },
+      {
+        "id": 9,
+        "title": "Deadly (Multiplayer)",
+        "description": "Get 4 kills in 4 seconds or less in multiplayer",
+        "gamerscore": 20
+      },
+      {
+        "id": 15,
+        "title": "Unyielding (Multiplayer)",
+        "description": "Get 30 kills before being killed in multiplayer",
+        "gamerscore": 32
+      },
+      {
+        "id": 20,
+        "title": "Falcon (Multiplayer)",
+        "description": "Shoot down 100 helicopters in multiplayer",
+        "gamerscore": 16
+      },
+      {
+        "id": 32,
+        "title": "Sniper (Multiplayer)",
+        "description": "Get a career total of 500 head shots in multiplayer",
+        "gamerscore": 36
+      },
+      {
+        "id": 36,
+        "title": "Committed (Multiplayer)",
+        "description": "Play for 8 hours straight in multiplayer",
+        "gamerscore": 28
+      },
+      {
+        "id": 42,
+        "title": "Master of Ceremonies",
+        "description": "Host at least 1000 matches",
+        "gamerscore": 24
+      },
+      {
+        "id": 43,
+        "title": "Coop 1-1",
+        "description": "Win missions in the cooperative campaign",
+        "gamerscore": 8
+      },
+      {
+        "id": 44,
+        "title": "Coop 1-2",
+        "description": "Win missions in the cooperative campaign",
+        "gamerscore": 8
+      },
+      {
+        "id": 45,
+        "title": "Coop 1-3",
+        "description": "Win missions in the cooperative campaign",
+        "gamerscore": 2
+      },
+      {
+        "id": 46,
+        "title": "Coop 1-4",
+        "description": "Win missions in the cooperative campaign",
+        "gamerscore": 8
+      },
+      {
+        "id": 47,
+        "title": "World Champion (Multiplayer)",
+        "description": "Climb to the top of the universal leaderboard",
+        "gamerscore": 40
+      },
+      {
+        "id": 48,
+        "title": "Solo champion (Multiplayer)",
+        "description": "Climb to the top of the solo leaderboard",
+        "gamerscore": 32
+      },
+      {
+        "id": 49,
+        "title": "Team champion (Multiplayer)",
+        "description": "Climb to the top of the team leaderboard",
+        "gamerscore": 32
+      },
+      {
+        "id": 50,
+        "title": "Reach Ramirez (normal)",
+        "description": "Reach Captain Ramirez’s position",
+        "gamerscore": 25
+      },
+      {
+        "id": 51,
+        "title": "Reach Ramirez (hard)",
+        "description": "Reach Captain Ramirez’s position",
+        "gamerscore": 25
+      },
+      {
+        "id": 52,
+        "title": "Secure Ballantine (normal)",
+        "description": "Secure the US president",
+        "gamerscore": 25
+      },
+      {
+        "id": 53,
+        "title": "Escort Ruiz-Pena (normal)",
+        "description": "Escort the Mexican president to US Embassy",
+        "gamerscore": 25
+      },
+      {
+        "id": 54,
+        "title": "Neutralize rebel outpost (norm.)",
+        "description": "Neutralize a rebel outpost blocking the highway",
+        "gamerscore": 25
+      },
+      {
+        "id": 55,
+        "title": "Eliminate defenses (normal)",
+        "description": "Eliminate Chapultepek castle defenses",
+        "gamerscore": 25
+      },
+      {
+        "id": 56,
+        "title": "Secure US tanks (normal)",
+        "description": "Take control of 50 US tanks stolen by rebels",
+        "gamerscore": 25
+      },
+      {
+        "id": 57,
+        "title": "Protect US president (normal)",
+        "description": "Locate and protect US president",
+        "gamerscore": 25
+      },
+      {
+        "id": 58,
+        "title": "Reach the Football (normal)",
+        "description": "Reach the Football's location",
+        "gamerscore": 25
+      },
+      {
+        "id": 59,
+        "title": "Clear the way (normal)",
+        "description": "Clear access to rebel HQ",
+        "gamerscore": 25
+      },
+      {
+        "id": 60,
+        "title": "Capture Ontiveros (normal)",
+        "description": "Capture General Ontiveros alive",
+        "gamerscore": 25
+      },
+      {
+        "id": 61,
+        "title": "Locate the Football (normal)",
+        "description": "Take the Football back from Carlos Ontiveros",
+        "gamerscore": 25
+      },
+      {
+        "id": 62,
+        "title": "Secure Ballantine (hard)",
+        "description": "Secure the US president",
+        "gamerscore": 25
+      },
+      {
+        "id": 63,
+        "title": "Escort Ruiz-Pena (hard)",
+        "description": "Escort the Mexican president to US Embassy",
+        "gamerscore": 25
+      },
+      {
+        "id": 64,
+        "title": "Neutralize rebel outpost (hard)",
+        "description": "Neutralize a rebel outpost blocking the highway",
+        "gamerscore": 25
+      },
+      {
+        "id": 65,
+        "title": "Eliminate defenses (hard)",
+        "description": "Eliminate Chapultepek castle defenses",
+        "gamerscore": 25
+      },
+      {
+        "id": 66,
+        "title": "Secure US tanks (hard)",
+        "description": "Take control of 50 US tanks stolen by rebels",
+        "gamerscore": 25
+      },
+      {
+        "id": 67,
+        "title": "Protect US president (hard)",
+        "description": "Locate and protect US president",
+        "gamerscore": 25
+      },
+      {
+        "id": 68,
+        "title": "Reach the Football (hard)",
+        "description": "Reach the Football's location",
+        "gamerscore": 25
+      },
+      {
+        "id": 69,
+        "title": "Clear the way (hard)",
+        "description": "Clear access to rebel HQ",
+        "gamerscore": 25
+      },
+      {
+        "id": 70,
+        "title": "Capture Ontiveros (hard)",
+        "description": "Capture General Ontiveros alive",
+        "gamerscore": 25
+      },
+      {
+        "id": 71,
+        "title": "Locate the Football (hard)",
+        "description": "Take the Football back from Carlos Ontiveros",
+        "gamerscore": 25
+      },
+      {
+        "id": 72,
+        "title": "Complete the training mission",
+        "description": "Complete the training mission",
+        "gamerscore": 25
+      },
+      {
+        "id": 73,
+        "title": "Perfect chapter 1 (Multiplayer)",
+        "description": "Complete all primary and secondary objectives in chapter 1",
+        "gamerscore": 40
+      },
+      {
+        "id": 84,
+        "title": "Explorer (Multiplayer)",
+        "description": "Win 5 Team or Solo matches on each original MP map with at least 5 different gamertags in the room",
+        "gamerscore": 20
+      },
+      {
+        "id": 85,
+        "title": "Victor (Multiplayer)",
+        "description": "Win a public player match in all original game types with at least 5 different gamertags in the room",
+        "gamerscore": 10
+      },
+      {
+        "id": 86,
+        "title": "Team Player (Multiplayer)",
+        "description": "Win 30 co-op matches with at least 6 gamertags in the room",
+        "gamerscore": 15
+      },
+      {
+        "id": 88,
+        "title": "Assassin (Multiplayer)",
+        "description": "Find and kill an opponent who has the Assassin Achievement",
+        "gamerscore": 15
+      },
+      {
+        "id": 89,
+        "title": "Crack Shot (Multiplayer)",
+        "description": "Kill 10 players with gunshots and at least 5 gamertags in the room without reloading or dying",
+        "gamerscore": 15
+      }
+    ]
+  },
+  "error": null,
+  "metadata_source": "owned RexGlue-extracted title metadata"
+}
