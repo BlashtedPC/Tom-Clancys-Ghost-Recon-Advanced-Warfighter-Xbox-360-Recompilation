@@ -23,7 +23,7 @@
 - Unlock the original Tom Clancy's Ghost Recon Advanced Warfighter achievements through RexLiveless and RecompLauncher.
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
 - **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. Version 1.0 is Windows-only and does not connect to Xbox 360 consoles.
-- **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. 
+- **Hide Notifications** (off by default) stops message, invite and friend-request pop-ups. The Guide still opens as usual and achievement pop-ups stay.
 - **Discord Rich Presence** lets you show when you’re in the menus, leading your squad through the campaign, or playing co-op or competitive multiplayer.
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Complete co-op missions, finish multiplayer matches, or work toward a season-long objective. Weekend rewards include Ghost insignia and callsign badges. Seasonal challenges have larger goals and can unlock an embroidered Ghost patch and matching nameplate.
 - Progress from level 1 to 100 and show your level next to your name in multiplayer lobbies.
@@ -51,7 +51,7 @@
 - **Enhanced controller feedback** is on by default under **Controls**. It enables DualSense adaptive triggers, Xbox impulse trigger rumble, and advanced haptics on supported DualSense, Nintendo Switch 2, and Steam Controller hardware. Controller features depend on the device and connection.
 - **VR virtual screen:** Play on an optional virtual screen on Windows, with Linux/Steam Deck covered as that port becomes available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching glyphs. Menu hand-pinch and opt-in gaze selection depend on the headset and runtime.
 - Fine-tune the picture with full-screen and windowed modes, DirectX 12 or Vulkan rendering, FXAA, anisotropic filtering, VSync, variable refresh rate, resolutions up to 8K, and proper 60 FPS support.
-- Enable **HDR output** in **Graphics** on a compatible display. Adjust paper white and black levels for your screen, with SDR fallback.
+- Enable **HDR output** under **Display** on a compatible display. Adjust peak brightness, paper white, black level and saturation for your screen, with SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well.
 
 <h2 align="center">Miscellaneous Additions</h2>
@@ -92,7 +92,7 @@ The original Xbox 360 release of Tom Clancy’s Ghost Recon Advanced Warfighter 
 
 <p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from <a href="https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation/releases">Releases</a> once version 1.0 is published.</p>
 
-<p align="center">Setup accepts a disc image (ISO), a Games on Demand (SVOD) header file with its data folder, or a folder of extracted game files. Visual Studio C++ Build Tools and LLVM must be installed.</p>
+<p align="center">Setup accepts a disc image (ISO), a Games on Demand (SVOD) header file with its data folder, or a folder of extracted game files. You don't need to add build tools by hand: setup installs any that are missing after you accept Microsoft's license terms.</p>
 
 <p align="center"><em>Support for macOS, iOS, and Roku is not planned. I'm focusing on platforms that give players more freedom to build, install, and run GRAW on their own terms, not platforms that restrict your technical freedoms.</em></p>
 

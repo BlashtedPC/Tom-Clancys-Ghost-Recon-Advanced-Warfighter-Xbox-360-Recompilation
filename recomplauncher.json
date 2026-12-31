@@ -68,6 +68,24 @@
       "{data}/graw-local/front/build/graw.exe",
       "{data}/graw-local/mp/build/grawmp.exe",
       "{data}/graw-local/campaign/build/grawyeti.exe"
+    ],
+    "options": [
+      {
+        "id": "vs_build_tools",
+        "required": true,
+        "label": "Install missing Microsoft Visual Studio Build Tools",
+        "note": "Uses existing compatible tools when available. A first-time install may take a couple minutes and ask for administrator approval. If it fails, setup lists the tools to install manually.",
+        "os": [
+          "windows"
+        ],
+        "args": [
+          "--accept-vs-license"
+        ],
+        "license": {
+          "name": "Microsoft Visual Studio Build Tools license terms",
+          "url": "https://visualstudio.microsoft.com/license-terms/"
+        }
+      }
     ]
   },
   "config": [
@@ -82,6 +100,383 @@
     }
   ],
   "settings": [
+    {
+      "id": "language",
+      "label": "Language",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "System language",
+          "set": {
+            "graw/language": "\"system\""
+          }
+        },
+        {
+          "label": "English",
+          "set": {
+            "graw/language": "\"en\""
+          }
+        },
+        {
+          "label": "Japanese",
+          "set": {
+            "graw/language": "\"ja\""
+          }
+        },
+        {
+          "label": "Deutsch",
+          "set": {
+            "graw/language": "\"de\""
+          }
+        },
+        {
+          "label": "Français",
+          "set": {
+            "graw/language": "\"fr\""
+          }
+        },
+        {
+          "label": "Español",
+          "set": {
+            "graw/language": "\"es\""
+          }
+        },
+        {
+          "label": "Italiano",
+          "set": {
+            "graw/language": "\"it\""
+          }
+        },
+        {
+          "label": "Korean",
+          "set": {
+            "graw/language": "\"ko\""
+          }
+        },
+        {
+          "label": "Português",
+          "set": {
+            "graw/language": "\"pt\""
+          }
+        },
+        {
+          "label": "Chinese",
+          "set": {
+            "graw/language": "\"zh\""
+          }
+        },
+        {
+          "label": "Turkish",
+          "set": {
+            "graw/language": "\"tr\""
+          }
+        },
+        {
+          "label": "Vietnamese",
+          "set": {
+            "graw/language": "\"vi\""
+          }
+        },
+        {
+          "label": "Russian",
+          "set": {
+            "graw/language": "\"ru\""
+          }
+        },
+        {
+          "label": "Arabic",
+          "set": {
+            "graw/language": "\"ar\""
+          }
+        },
+        {
+          "label": "Thai",
+          "set": {
+            "graw/language": "\"th\""
+          }
+        },
+        {
+          "label": "Polish",
+          "set": {
+            "graw/language": "\"pl\""
+          }
+        },
+        {
+          "label": "Traditional Chinese",
+          "set": {
+            "graw/language": "\"zht\""
+          }
+        },
+        {
+          "label": "Indonesian",
+          "set": {
+            "graw/language": "\"id\""
+          }
+        },
+        {
+          "label": "Dutch",
+          "set": {
+            "graw/language": "\"nl\""
+          }
+        },
+        {
+          "label": "Hindi",
+          "set": {
+            "graw/language": "\"hi\""
+          }
+        },
+        {
+          "label": "Swedish",
+          "set": {
+            "graw/language": "\"sv\""
+          }
+        },
+        {
+          "label": "Czech",
+          "set": {
+            "graw/language": "\"cs\""
+          }
+        },
+        {
+          "label": "Ukrainian",
+          "set": {
+            "graw/language": "\"uk\""
+          }
+        },
+        {
+          "label": "Danish",
+          "set": {
+            "graw/language": "\"da\""
+          }
+        },
+        {
+          "label": "Norwegian",
+          "set": {
+            "graw/language": "\"nb\""
+          }
+        },
+        {
+          "label": "Finnish",
+          "set": {
+            "graw/language": "\"fi\""
+          }
+        },
+        {
+          "label": "Hungarian",
+          "set": {
+            "graw/language": "\"hu\""
+          }
+        },
+        {
+          "label": "Romanian",
+          "set": {
+            "graw/language": "\"ro\""
+          }
+        },
+        {
+          "label": "Greek",
+          "set": {
+            "graw/language": "\"el\""
+          }
+        },
+        {
+          "label": "Hebrew",
+          "set": {
+            "graw/language": "\"he\""
+          }
+        },
+        {
+          "label": "Persian",
+          "set": {
+            "graw/language": "\"fa\""
+          }
+        },
+        {
+          "label": "Bengali",
+          "set": {
+            "graw/language": "\"bn\""
+          }
+        },
+        {
+          "label": "Malay",
+          "set": {
+            "graw/language": "\"ms\""
+          }
+        },
+        {
+          "label": "Filipino",
+          "set": {
+            "graw/language": "\"fil\""
+          }
+        },
+        {
+          "label": "Slovak",
+          "set": {
+            "graw/language": "\"sk\""
+          }
+        },
+        {
+          "label": "Bulgarian",
+          "set": {
+            "graw/language": "\"bg\""
+          }
+        },
+        {
+          "label": "Croatian",
+          "set": {
+            "graw/language": "\"hr\""
+          }
+        },
+        {
+          "label": "Serbian",
+          "set": {
+            "graw/language": "\"sr\""
+          }
+        },
+        {
+          "label": "Urdu",
+          "set": {
+            "graw/language": "\"ur\""
+          }
+        },
+        {
+          "label": "Tamil",
+          "set": {
+            "graw/language": "\"ta\""
+          }
+        },
+        {
+          "label": "Lithuanian",
+          "set": {
+            "graw/language": "\"lt\""
+          }
+        },
+        {
+          "label": "Latvian",
+          "set": {
+            "graw/language": "\"lv\""
+          }
+        },
+        {
+          "label": "Estonian",
+          "set": {
+            "graw/language": "\"et\""
+          }
+        },
+        {
+          "label": "Slovenian",
+          "set": {
+            "graw/language": "\"sl\""
+          }
+        },
+        {
+          "label": "Catalan",
+          "set": {
+            "graw/language": "\"ca\""
+          }
+        },
+        {
+          "label": "Icelandic",
+          "set": {
+            "graw/language": "\"is\""
+          }
+        },
+        {
+          "label": "Marathi",
+          "set": {
+            "graw/language": "\"mr\""
+          }
+        },
+        {
+          "label": "Afrikaans",
+          "set": {
+            "graw/language": "\"af\""
+          }
+        },
+        {
+          "label": "Telugu",
+          "set": {
+            "graw/language": "\"te\""
+          }
+        },
+        {
+          "label": "Punjabi",
+          "set": {
+            "graw/language": "\"pa\""
+          }
+        },
+        {
+          "label": "Gujarati",
+          "set": {
+            "graw/language": "\"gu\""
+          }
+        },
+        {
+          "label": "Kannada",
+          "set": {
+            "graw/language": "\"kn\""
+          }
+        },
+        {
+          "label": "Malayalam",
+          "set": {
+            "graw/language": "\"ml\""
+          }
+        },
+        {
+          "label": "Swahili",
+          "set": {
+            "graw/language": "\"sw\""
+          }
+        },
+        {
+          "label": "Amharic",
+          "set": {
+            "graw/language": "\"am\""
+          }
+        },
+        {
+          "label": "Hausa",
+          "set": {
+            "graw/language": "\"ha\""
+          }
+        },
+        {
+          "label": "Burmese",
+          "set": {
+            "graw/language": "\"my\""
+          }
+        },
+        {
+          "label": "Khmer",
+          "set": {
+            "graw/language": "\"km\""
+          }
+        },
+        {
+          "label": "Javanese",
+          "set": {
+            "graw/language": "\"jv\""
+          }
+        },
+        {
+          "label": "Pashto",
+          "set": {
+            "graw/language": "\"ps\""
+          }
+        },
+        {
+          "label": "Uzbek",
+          "set": {
+            "graw/language": "\"uz\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw/language": "\"system\""
+      },
+      "in": "main"
+    },
     {
       "id": "fullscreen",
       "label": "Window Mode",
@@ -649,6 +1044,75 @@
       ],
       "defaults": {
         "graw.aim/mouse_acceleration": "false"
+      }
+    },
+    {
+      "id": "hide_notifications",
+      "label": "Hide Notifications",
+      "group": "Privacy",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "uno/streamer_mode": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "uno/streamer_mode": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "uno/streamer_mode": "false"
+      }
+    },
+    {
+      "id": "mute",
+      "label": "Mute audio",
+      "group": "Audio",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "apu/mute": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "apu/mute": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "apu/mute": "false"
+      }
+    },
+    {
+      "id": "vibration",
+      "label": "Controller vibration",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "hid/vibration": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "hid/vibration": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "hid/vibration": "true"
       }
     }
   ],
