@@ -84,25 +84,99 @@
   "settings": [
     {
       "id": "fullscreen",
-      "label": "Fullscreen",
+      "label": "Window Mode",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Borderless",
+          "set": {
+            "ui/fullscreen": "true",
+            "ui/fullscreen_exclusive": "false"
+          }
+        },
+        {
+          "label": "Exclusive",
+          "set": {
+            "ui/fullscreen": "true",
+            "ui/fullscreen_exclusive": "true"
+          }
+        },
+        {
+          "label": "Windowed",
+          "set": {
+            "ui/fullscreen": "false",
+            "ui/fullscreen_exclusive": "false"
+          }
+        }
+      ],
+      "defaults": {
+        "ui/fullscreen": "true",
+        "ui/fullscreen_exclusive": "false"
+      }
+    },
+    {
+      "id": "monitor",
+      "label": "Monitor",
+      "group": "Display",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Default",
+          "set": {
+            "ui/monitor": "0"
+          }
+        },
+        {
+          "label": "1",
+          "set": {
+            "ui/monitor": "1"
+          }
+        },
+        {
+          "label": "2",
+          "set": {
+            "ui/monitor": "2"
+          }
+        },
+        {
+          "label": "3",
+          "set": {
+            "ui/monitor": "3"
+          }
+        },
+        {
+          "label": "4",
+          "set": {
+            "ui/monitor": "4"
+          }
+        }
+      ],
+      "defaults": {
+        "ui/monitor": "0"
+      }
+    },
+    {
+      "id": "skip_intro",
+      "label": "Skip Intro Videos",
       "group": "Display",
       "in": "main",
       "choices": [
         {
           "label": "Off",
           "set": {
-            "ui/fullscreen": "false"
+            "graw.aim/skip_intro": "false"
           }
         },
         {
           "label": "On",
           "set": {
-            "ui/fullscreen": "true"
+            "graw.aim/skip_intro": "true"
           }
         }
       ],
       "defaults": {
-        "ui/fullscreen": "false"
+        "graw.aim/skip_intro": "false"
       }
     },
     {
@@ -289,6 +363,292 @@
       ],
       "defaults": {
         "graw.hud/show_fps": "true"
+      }
+    },
+    {
+      "id": "invert_y",
+      "label": "Invert Y Axis",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "graw.aim/invert_y": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "graw.aim/invert_y": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/invert_y": "false"
+      }
+    },
+    {
+      "id": "look_x",
+      "label": "Horizontal Sensitivity",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "50%",
+          "set": {
+            "graw.aim/look_x": "\"50\""
+          }
+        },
+        {
+          "label": "75%",
+          "set": {
+            "graw.aim/look_x": "\"75\""
+          }
+        },
+        {
+          "label": "100%",
+          "set": {
+            "graw.aim/look_x": "\"100\""
+          }
+        },
+        {
+          "label": "125%",
+          "set": {
+            "graw.aim/look_x": "\"125\""
+          }
+        },
+        {
+          "label": "150%",
+          "set": {
+            "graw.aim/look_x": "\"150\""
+          }
+        },
+        {
+          "label": "200%",
+          "set": {
+            "graw.aim/look_x": "\"200\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/look_x": "\"100\""
+      }
+    },
+    {
+      "id": "look_y",
+      "label": "Vertical Sensitivity",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "50%",
+          "set": {
+            "graw.aim/look_y": "\"50\""
+          }
+        },
+        {
+          "label": "75%",
+          "set": {
+            "graw.aim/look_y": "\"75\""
+          }
+        },
+        {
+          "label": "100%",
+          "set": {
+            "graw.aim/look_y": "\"100\""
+          }
+        },
+        {
+          "label": "125%",
+          "set": {
+            "graw.aim/look_y": "\"125\""
+          }
+        },
+        {
+          "label": "150%",
+          "set": {
+            "graw.aim/look_y": "\"150\""
+          }
+        },
+        {
+          "label": "200%",
+          "set": {
+            "graw.aim/look_y": "\"200\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/look_y": "\"100\""
+      }
+    },
+    {
+      "id": "curve",
+      "label": "Aim Response Curve",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Standard",
+          "set": {
+            "graw.aim/curve": "\"standard\""
+          }
+        },
+        {
+          "label": "Precision",
+          "set": {
+            "graw.aim/curve": "\"precision\""
+          }
+        },
+        {
+          "label": "Dynamic",
+          "set": {
+            "graw.aim/curve": "\"dynamic\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/curve": "\"standard\""
+      }
+    },
+    {
+      "id": "lt_deadzone",
+      "label": "Left Trigger Deadzone",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "0%",
+          "set": {
+            "graw.aim/left_trigger_deadzone": "\"0\""
+          }
+        },
+        {
+          "label": "10%",
+          "set": {
+            "graw.aim/left_trigger_deadzone": "\"10\""
+          }
+        },
+        {
+          "label": "20%",
+          "set": {
+            "graw.aim/left_trigger_deadzone": "\"20\""
+          }
+        },
+        {
+          "label": "30%",
+          "set": {
+            "graw.aim/left_trigger_deadzone": "\"30\""
+          }
+        },
+        {
+          "label": "40%",
+          "set": {
+            "graw.aim/left_trigger_deadzone": "\"40\""
+          }
+        },
+        {
+          "label": "50%",
+          "set": {
+            "graw.aim/left_trigger_deadzone": "\"50\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/left_trigger_deadzone": "\"0\""
+      }
+    },
+    {
+      "id": "rt_deadzone",
+      "label": "Right Trigger Deadzone",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "0%",
+          "set": {
+            "graw.aim/right_trigger_deadzone": "\"0\""
+          }
+        },
+        {
+          "label": "10%",
+          "set": {
+            "graw.aim/right_trigger_deadzone": "\"10\""
+          }
+        },
+        {
+          "label": "20%",
+          "set": {
+            "graw.aim/right_trigger_deadzone": "\"20\""
+          }
+        },
+        {
+          "label": "30%",
+          "set": {
+            "graw.aim/right_trigger_deadzone": "\"30\""
+          }
+        },
+        {
+          "label": "40%",
+          "set": {
+            "graw.aim/right_trigger_deadzone": "\"40\""
+          }
+        },
+        {
+          "label": "50%",
+          "set": {
+            "graw.aim/right_trigger_deadzone": "\"50\""
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/right_trigger_deadzone": "\"0\""
+      }
+    },
+    {
+      "id": "mouse_smoothing",
+      "label": "Mouse Smoothing",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "graw.aim/mouse_smoothing": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "graw.aim/mouse_smoothing": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/mouse_smoothing": "false"
+      }
+    },
+    {
+      "id": "mouse_acceleration",
+      "label": "Mouse Acceleration",
+      "group": "Controls",
+      "in": "main",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "graw.aim/mouse_acceleration": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "graw.aim/mouse_acceleration": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "graw.aim/mouse_acceleration": "false"
       }
     }
   ],

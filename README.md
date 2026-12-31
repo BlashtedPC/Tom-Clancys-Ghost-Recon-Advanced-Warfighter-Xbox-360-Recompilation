@@ -39,6 +39,9 @@
 
 <h2 align="center">Controls, Accessibility, VR, and Graphics</h2>
 
+- Choose borderless, exclusive or windowed display and which monitor to use, and skip the logo and intro videos.
+- Set how aiming feels: invert the Y axis, horizontal and vertical sensitivity, a Standard, Precision or Dynamic response curve, trigger deadzones, and optional mouse smoothing and acceleration. The defaults play like the original.
+
 - Play with a compatible controller or use the keyboard and mouse to participate in warfare. Remap keyboard and mouse controls inspired by modern shooters in the game settings.
 - Use the mouse to navigate every menu, click options, and confirm prompts. Button prompts switch automatically between your current keybinds and the active supported controller’s glyphs in the original menus and the **RexLiveless Guide**, including **Xbox, PlayStation, and Nintendo Switch**. Adjust aim and crouch bindings in **Game Settings** where provided.
 - **Adaptive controllers:** Use the **Xbox Adaptive Controller** or **PlayStation Access controller** with custom mappings. Adjust the left-stick deadzone and other controller options under **Controls**.
